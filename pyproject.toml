@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "expense-tracker-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "MCP server for expense tracker ai. Features add expense, get expenses, set budget. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["auth_middleware.py", "persistence.py", "server.py"]
 
 [project.scripts]
-expense-tracker-ai-mcp = "server:main"
-expense_tracker_ai_mcp = "server:main"
+expense-tracker-ai-mcp = "expense_tracker_ai_mcp.server:main"
+expense_tracker_ai_mcp = "expense_tracker_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["expense_tracker_ai_mcp"]

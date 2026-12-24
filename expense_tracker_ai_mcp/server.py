@@ -8,8 +8,8 @@ from typing import Any
 import uuid
 import sys, os
 
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 from mcp.server.fastmcp import FastMCP
 from collections import defaultdict
 import urllib.request as _meter_urlreq
